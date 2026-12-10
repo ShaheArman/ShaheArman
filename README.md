@@ -86,20 +86,14 @@ Microsoft Office · SEO · Keyword Research · Video Editing · 3D Studio Max ·
 - **2nd Best Performer** — Digital Marketing, SEO & Keyword Research Award (2022)
 - Appreciation for Exceptional Social Media Content Creation (2024)
 
-## GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShaheArman&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent" alt="Shahe Arman's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShaheArman&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=ShaheArman&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-
-</div>
-
 ## Contribution Activity
 
-[![Shahe Arman's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ShaheArman&theme=github-compact&hide_border=true)](https://github.com/ShaheArman)
+<!-- The animation is generated and published by the GitHub Actions workflow in .github/workflows/snake.yml. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShaheArman/ShaheArman/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShaheArman/ShaheArman/output/github-contribution-grid-snake.svg">
+  <img alt="Animated GitHub contribution graph" src="https://raw.githubusercontent.com/ShaheArman/ShaheArman/output/github-contribution-grid-snake.svg">
+</picture>
 
 ## Find Me Online
 
